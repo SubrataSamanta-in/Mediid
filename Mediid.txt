@@ -1,0 +1,63 @@
+Hi, I’m Subrata
+🚀 About Me
+
+I’m a 20-year-old developer from India, passionate about building impactful solutions at the intersection of AI, healthcare, and social good. My long-term goal is to become a top-level coder & AI researcher. I train myself with an MIT-like study approach, spending 4+ hours daily learning AI, coding.
+
+Currently, I’m participating in Smart India Hackathon 2025 (SIH) and leading projects that aim to create digital solutions for healthcare, governance, and sustainability.
+
+🏗️ Highlight Project: MediID
+
+MediID is a QR-based digital health record system for migrants and locals in Kerala.
+
+Each person receives a unique QR MediID linked to their lifelong health records.
+
+Doctors can scan to access past history & upload new prescriptions securely.
+
+An AI safety layer checks prescriptions for allergies or risky drug interactions.
+
+Abnormal diseases can be flagged → alerts to the health department for outbreak control.
+
+Migrants & international patients get equal, portable, and privacy-friendly healthcare access.
+
+This project is aligned with United Nations SDGs (Good Health, Reduced Inequalities, Sustainable Cities) and supports India’s Ayushman Bharat Digital Mission (ABDM).
+
+💡 Areas of Interest
+
+🤖 Artificial Intelligence & Machine Learning
+
+🏥 MedTech / BioTech / HealthTech
+
+🌍 Sustainability & AI for Social Good
+
+🛠️ Full-stack Web & App Development (React, Flutter, Node.js, Django)
+
+🔒 Data Security, Blockchain, Privacy-Preserving Systems
+
+🇯🇵 Japanese Language + Tech for Cross-Border Collaboration
+
+🛠️ Tech Stack
+
+Languages: Java, Python, JavaScript, TypeScript, SQL
+Frameworks & Tools: React, Flutter, Node.js, Django, TensorFlow, OpenCV
+Databases: PostgreSQL, MongoDB
+DevOps & Cloud: AWS, GitHub Actions, Docker
+Other: WebRTC, Twilio, Maps API, Blockchain (basic), OAuth
+
+🌟 Achievements & Goals
+
+Selected project for SIH 2025 – Healthcare Track (Government of Kerala)
+
+Built prototypes for AI-driven medical support apps (emergency care, telemedicine, lifelong records)
+
+Exploring crowd management & AI safety for large gatherings like Kumbh Mela
+
+On a path to deeply master AI & coding, aiming for R&D roles in Japan
+
+📫 Connect with Me
+
+💻 GitHub: [https://github.com/SubrataSamanta-in]
+
+📧 Email: [subrata63727@gmail.com]
+
+🌐 LinkedIn: [https://www.linkedin.com/in/subrata-samanta-280a5a279/]
+
